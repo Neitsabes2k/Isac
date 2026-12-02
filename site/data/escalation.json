@@ -11,8 +11,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/rikers.png",
    "loot": "Urban Lookout",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/urbanlookout.png",
-   "appearances": 13,
-   "last_seen_days": 30
+   "appearances": 14,
+   "last_seen_days": 1
   },
   {
    "mission": "Roosevelt Island",
@@ -20,8 +20,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Electrique",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/electrique.png",
-   "appearances": 20,
-   "last_seen_days": 9
+   "appearances": 21,
+   "last_seen_days": 1
   },
   {
    "mission": "DCD Headquarters",
@@ -29,8 +29,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Umbra Initiative",
    "lootIcon": "https://prototrack.gg/assets/division2/gearsets/umbrainitiative.png",
-   "appearances": 14,
-   "last_seen_days": 9
+   "appearances": 15,
+   "last_seen_days": 1
   },
   {
    "mission": "Air & Space Museum",
@@ -38,7 +38,7 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/truesons.png",
    "loot": "Ongoing Directive",
    "lootIcon": "https://prototrack.gg/assets/division2/gearsets/ongoingdirective.png",
-   "appearances": 17,
+   "appearances": 18,
    "last_seen_days": 1
   },
   {
@@ -47,8 +47,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
    "loot": "Field General",
    "lootIcon": "https://prototrack.gg/assets/division2/gearsets/fieldgeneral.png",
-   "appearances": 2,
-   "last_seen_days": 4
+   "appearances": 3,
+   "last_seen_days": 1
   }
  ],
  "caches": [
@@ -56,17 +56,17 @@
    "type": "Prototype Gear Cache",
    "item": "Kneepads",
    "icon": "https://prototrack.gg/assets/division2/gear/kneepads.png",
-   "appearances": 34,
-   "last_seen_days": 24
+   "appearances": 35,
+   "last_seen_days": 1
   },
   {
    "type": "Prototype Weapon Cache",
    "item": "Assault Rifles",
    "icon": "https://prototrack.gg/assets/division2/weapons/ar.png",
-   "appearances": 30,
-   "last_seen_days": 9
+   "appearances": 31,
+   "last_seen_days": 1
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-01T08:11:17Z"
+ "updated": "2026-12-02T05:48:26Z"
 }
