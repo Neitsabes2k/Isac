@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "week": [
   "2026-12-01",
   "2026-12-07"
@@ -9,64 +9,64 @@
    "mission": "Wall Street",
    "faction": "Rikers",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/rikers.png",
-   "loot": "Ortiz Exuro",
-   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/ortizexuro.png",
-   "appearances": 11,
-   "last_seen_days": 20
+   "loot": "Ongoing Directive",
+   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/ongoingdirective.png",
+   "appearances": 18,
+   "last_seen_days": 2
   },
   {
    "mission": "Roosevelt Island",
    "faction": "Outcasts",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
-   "loot": "Palisade Steelworks",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/palisadesteelworks.png",
-   "appearances": 11,
-   "last_seen_days": 3
+   "loot": "Lengmo",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/lengmo.png",
+   "appearances": 15,
+   "last_seen_days": 22
   },
   {
    "mission": "DCD Headquarters",
    "faction": "Outcasts",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
-   "loot": "Airaldi Holdings",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/airaldiholdings.png",
-   "appearances": 17,
-   "last_seen_days": 22
+   "loot": "Tipping Scales",
+   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/tippingscales.png",
+   "appearances": 18,
+   "last_seen_days": 4
   },
   {
    "mission": "Air & Space Museum",
    "faction": "True Sons",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/truesons.png",
-   "loot": "Virtuoso",
-   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/virtuoso.png",
-   "appearances": 15,
-   "last_seen_days": 7
+   "loot": "Shotgun",
+   "lootIcon": "https://prototrack.gg/assets/division2/weapons/shotgun.png",
+   "appearances": 21,
+   "last_seen_days": 1
   },
   {
    "mission": "District Union Arena",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Shotgun",
-   "lootIcon": "https://prototrack.gg/assets/division2/weapons/shotgun.png",
-   "appearances": 20,
-   "last_seen_days": 3
+   "loot": "Grupo Sombra S.A.",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/gruposombrasa.png",
+   "appearances": 18,
+   "last_seen_days": 7
   }
  ],
  "caches": [
   {
    "type": "Prototype Gear Cache",
-   "item": "Gloves",
-   "icon": "https://prototrack.gg/assets/division2/gear/gloves.png",
-   "appearances": 35,
-   "last_seen_days": 17
+   "item": "Chest Pieces",
+   "icon": "https://prototrack.gg/assets/division2/gear/chest.png",
+   "appearances": 34,
+   "last_seen_days": 4
   },
   {
    "type": "Prototype Weapon Cache",
-   "item": "LMGs",
-   "icon": "https://prototrack.gg/assets/division2/weapons/lmg.png",
-   "appearances": 29,
-   "last_seen_days": 9
+   "item": "Rifles",
+   "icon": "https://prototrack.gg/assets/division2/weapons/rifle.png",
+   "appearances": 35,
+   "last_seen_days": 3
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-02T14:44:26Z"
+ "updated": "2026-12-03T10:16:08Z"
 }
