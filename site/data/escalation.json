@@ -11,8 +11,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/rikers.png",
    "loot": "Kneepad",
    "lootIcon": "https://prototrack.gg/assets/division2/gear/kneepads.png",
-   "appearances": 13,
-   "last_seen_days": 18
+   "appearances": 14,
+   "last_seen_days": 1
   },
   {
    "mission": "Roosevelt Island",
@@ -20,8 +20,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Virtuoso",
    "lootIcon": "https://prototrack.gg/assets/division2/gearsets/virtuoso.png",
-   "appearances": 16,
-   "last_seen_days": 3
+   "appearances": 17,
+   "last_seen_days": 1
   },
   {
    "mission": "DCD Headquarters",
@@ -29,7 +29,7 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Petrov Defense Group",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/petrovdefensegroup.png",
-   "appearances": 21,
+   "appearances": 22,
    "last_seen_days": 1
   },
   {
@@ -38,8 +38,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/truesons.png",
    "loot": "Holster",
    "lootIcon": "https://prototrack.gg/assets/division2/gear/holster.png",
-   "appearances": 18,
-   "last_seen_days": 20
+   "appearances": 19,
+   "last_seen_days": 1
   },
   {
    "mission": "District Union Arena",
@@ -47,8 +47,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
    "loot": "Zwiadowka Sp. z o.o",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/zwiadowkaspzoo.png",
-   "appearances": 16,
-   "last_seen_days": 19
+   "appearances": 17,
+   "last_seen_days": 1
   }
  ],
  "caches": [
@@ -56,17 +56,17 @@
    "type": "Prototype Gear Cache",
    "item": "Holsters",
    "icon": "https://prototrack.gg/assets/division2/gear/holster.png",
-   "appearances": 31,
-   "last_seen_days": 11
+   "appearances": 32,
+   "last_seen_days": 1
   },
   {
    "type": "Prototype Weapon Cache",
    "item": "Assault Rifles",
    "icon": "https://prototrack.gg/assets/division2/weapons/ar.png",
-   "appearances": 32,
+   "appearances": 33,
    "last_seen_days": 1
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-05T19:54:58Z"
+ "updated": "2026-12-05T23:38:16Z"
 }
