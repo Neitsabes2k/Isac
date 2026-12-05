@@ -11,8 +11,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/rikers.png",
    "loot": "Airaldi Holdings",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/airaldiholdings.png",
-   "appearances": 18,
-   "last_seen_days": 2
+   "appearances": 19,
+   "last_seen_days": 1
   },
   {
    "mission": "Roosevelt Island",
@@ -20,8 +20,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Petrov Defense Group",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/petrovdefensegroup.png",
-   "appearances": 20,
-   "last_seen_days": 6
+   "appearances": 21,
+   "last_seen_days": 1
   },
   {
    "mission": "DCD Headquarters",
@@ -29,8 +29,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Ember Engine",
    "lootIcon": "https://prototrack.gg/assets/division2/gearsets/emberengine.png",
-   "appearances": 3,
-   "last_seen_days": 25
+   "appearances": 4,
+   "last_seen_days": 1
   },
   {
    "mission": "Air & Space Museum",
@@ -38,8 +38,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/truesons.png",
    "loot": "Shiny Monkey Gear",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/shinymonkeygear.png",
-   "appearances": 13,
-   "last_seen_days": 21
+   "appearances": 14,
+   "last_seen_days": 1
   },
   {
    "mission": "District Union Arena",
@@ -47,8 +47,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
    "loot": "Strikers Battlegear",
    "lootIcon": "https://prototrack.gg/assets/division2/gearsets/strikersbattlegear.png",
-   "appearances": 8,
-   "last_seen_days": 20
+   "appearances": 9,
+   "last_seen_days": 1
   }
  ],
  "caches": [
@@ -56,17 +56,17 @@
    "type": "Prototype Gear Cache",
    "item": "Backpacks",
    "icon": "https://prototrack.gg/assets/division2/gear/backpack.png",
-   "appearances": 31,
-   "last_seen_days": 8
+   "appearances": 32,
+   "last_seen_days": 1
   },
   {
    "type": "Prototype Weapon Cache",
    "item": "Assault Rifles",
    "icon": "https://prototrack.gg/assets/division2/weapons/ar.png",
-   "appearances": 31,
-   "last_seen_days": 3
+   "appearances": 32,
+   "last_seen_days": 1
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-04T20:21:47Z"
+ "updated": "2026-12-05T00:23:34Z"
 }
