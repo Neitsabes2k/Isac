@@ -11,8 +11,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/rikers.png",
    "loot": "China Light Industries",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/chinalightindustriescorporation.png",
-   "appearances": 9,
-   "last_seen_days": 7
+   "appearances": 10,
+   "last_seen_days": 1
   },
   {
    "mission": "Roosevelt Island",
@@ -20,8 +20,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Skill Mods",
    "lootIcon": "https://prototrack.gg/assets/division2/gear/skillmod.png",
-   "appearances": 15,
-   "last_seen_days": 22
+   "appearances": 16,
+   "last_seen_days": 1
   },
   {
    "mission": "DCD Headquarters",
@@ -29,8 +29,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
    "loot": "Gear Mods",
    "lootIcon": "https://prototrack.gg/assets/division2/gear/gearmod.png",
-   "appearances": 23,
-   "last_seen_days": 18
+   "appearances": 24,
+   "last_seen_days": 1
   },
   {
    "mission": "Air & Space Museum",
@@ -38,8 +38,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/truesons.png",
    "loot": "Gloves",
    "lootIcon": "https://prototrack.gg/assets/division2/gear/gloves.png",
-   "appearances": 17,
-   "last_seen_days": 19
+   "appearances": 18,
+   "last_seen_days": 1
   },
   {
    "mission": "District Union Arena",
@@ -47,8 +47,8 @@
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
    "loot": "Palisade Steelworks",
    "lootIcon": "https://prototrack.gg/assets/division2/brandsets/palisadesteelworks.png",
-   "appearances": 12,
-   "last_seen_days": 4
+   "appearances": 13,
+   "last_seen_days": 1
   }
  ],
  "caches": [
@@ -56,17 +56,17 @@
    "type": "Prototype Gear Cache",
    "item": "Gloves",
    "icon": "https://prototrack.gg/assets/division2/gear/gloves.png",
-   "appearances": 36,
-   "last_seen_days": 4
+   "appearances": 37,
+   "last_seen_days": 1
   },
   {
    "type": "Prototype Weapon Cache",
    "item": "Rifles",
    "icon": "https://prototrack.gg/assets/division2/weapons/rifle.png",
-   "appearances": 36,
-   "last_seen_days": 3
+   "appearances": 37,
+   "last_seen_days": 1
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-06T19:54:20Z"
+ "updated": "2026-12-06T23:45:55Z"
 }
