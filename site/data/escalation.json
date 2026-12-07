@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "week": [
   "2026-12-01",
   "2026-12-07"
@@ -9,64 +9,64 @@
    "mission": "Wall Street",
    "faction": "Rikers",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/rikers.png",
-   "loot": "China Light Industries",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/chinalightindustriescorporation.png",
+   "loot": "Brazos de Arcabuz",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/brazosdearcabuz.png",
    "appearances": 10,
-   "last_seen_days": 1
+   "last_seen_days": 10
   },
   {
    "mission": "Roosevelt Island",
    "faction": "Outcasts",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
-   "loot": "Skill Mods",
-   "lootIcon": "https://prototrack.gg/assets/division2/gear/skillmod.png",
-   "appearances": 16,
-   "last_seen_days": 1
+   "loot": "Petrov Defense Group",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/petrovdefensegroup.png",
+   "appearances": 22,
+   "last_seen_days": 2
   },
   {
    "mission": "DCD Headquarters",
    "faction": "Outcasts",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
-   "loot": "Gear Mods",
-   "lootIcon": "https://prototrack.gg/assets/division2/gear/gearmod.png",
-   "appearances": 24,
-   "last_seen_days": 1
+   "loot": "Providence Defense",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/providencedefense.png",
+   "appearances": 19,
+   "last_seen_days": 35
   },
   {
    "mission": "Air & Space Museum",
    "faction": "True Sons",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/truesons.png",
-   "loot": "Gloves",
-   "lootIcon": "https://prototrack.gg/assets/division2/gear/gloves.png",
-   "appearances": 18,
-   "last_seen_days": 1
+   "loot": "Assault Rifle",
+   "lootIcon": "https://prototrack.gg/assets/division2/weapons/ar.png",
+   "appearances": 11,
+   "last_seen_days": 24
   },
   {
    "mission": "District Union Arena",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Palisade Steelworks",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/palisadesteelworks.png",
-   "appearances": 13,
-   "last_seen_days": 1
+   "loot": "Hard Wired",
+   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/hardwired.png",
+   "appearances": 21,
+   "last_seen_days": 7
   }
  ],
  "caches": [
   {
    "type": "Prototype Gear Cache",
-   "item": "Gloves",
-   "icon": "https://prototrack.gg/assets/division2/gear/gloves.png",
-   "appearances": 37,
-   "last_seen_days": 1
+   "item": "Holsters",
+   "icon": "https://prototrack.gg/assets/division2/gear/holster.png",
+   "appearances": 32,
+   "last_seen_days": 2
   },
   {
    "type": "Prototype Weapon Cache",
-   "item": "Rifles",
-   "icon": "https://prototrack.gg/assets/division2/weapons/rifle.png",
-   "appearances": 37,
-   "last_seen_days": 1
+   "item": "MMRs",
+   "icon": "https://prototrack.gg/assets/division2/weapons/mmr.png",
+   "appearances": 28,
+   "last_seen_days": 11
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-06T23:45:55Z"
+ "updated": "2026-12-07T21:54:39Z"
 }
