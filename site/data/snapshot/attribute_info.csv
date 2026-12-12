@@ -45,9 +45,9 @@ Attributes",Weapon Handling,,8%,12.0%,,,
 ,,Headshot Damage,,10%,15.0%,,,
 ,"Defensive
 Minor
-Attributes",Armor Regeneration,,4925/s,7388.0%,,,
+Attributes",Armor Regeneration,,4925/s,7388,,,
 ,,Hazard Protection,,10%,15.0%,,,
-,,Health,,"18,935",28403.0%,,,
+,,Health,,"18,935",28403,,,
 ,,Explosive Resistance,,10%,15.0%,,,
 ,"Skill
 Minor
