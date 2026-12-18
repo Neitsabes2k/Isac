@@ -139,20 +139,23 @@ Increase the chance of applying Burn of Spontaneous Combustion to 60%
 Increase the Duration of the Burn Damage debuff of Spontaneous Combustion by 50%",,,
 Ember Engine,,,,,,,,,
 ,Armor,"10%
-Total Armor","1%
+Total Armor
+
+150%
+Increased
+Threat","1%
 Armor Regen
 
 50%
 Shield Health","Makeshift Repairs
 
 Whenever you or your shield take damage,
-25% of that amount is repaired to both over 10s. ","Improved Materials
+35% of that amount is repaired to both over 5s. ","Improved Materials
 
-Decreases time taken for Makeshift Repairs
-from 10s to 5s. ","Process Refinery
+Increases Makeshit Repairs from 35% to 50%.
+","Process Refinery
 
-Increases Makeshift Repairs from 25% over 10s
-to 35% over 10s",Utility,"LZ and DZ
+Increases Makeshift Repairs speed from 5s to 3s.",Utility,"LZ and DZ
 ",
 "Foundry Bulwark
 ",,,,,,,,,

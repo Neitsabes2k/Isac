@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "week": [
   "2026-12-15",
   "2026-12-21"
@@ -9,46 +9,46 @@
    "mission": "Pathway Park",
    "faction": "Cleaners",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/cleaners.png",
-   "loot": "Tipping Scales",
-   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/tippingscales.png",
-   "appearances": 19,
-   "last_seen_days": 14
+   "loot": "Habsburg Guard",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/habsburgguard.png",
+   "appearances": 17,
+   "last_seen_days": 22
   },
   {
    "mission": "Camp White Oak",
    "faction": "Black Tusk",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/blacktusks.png",
-   "loot": "Hard Wired",
-   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/hardwired.png",
-   "appearances": 22,
-   "last_seen_days": 10
+   "loot": "Tipping Scales",
+   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/tippingscales.png",
+   "appearances": 20,
+   "last_seen_days": 1
   },
   {
    "mission": "Grand Washington Hotel",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Pistol",
-   "lootIcon": "https://prototrack.gg/assets/division2/weapons/pistol.png",
-   "appearances": 17,
-   "last_seen_days": 35
+   "loot": "Richter & Kaiser GmbH",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/richterkaisergmbh.png",
+   "appearances": 10,
+   "last_seen_days": 63
   },
   {
    "mission": "Jefferson Trade Center",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Sokolov Concern",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/sokolovconcern.png",
-   "appearances": 20,
-   "last_seen_days": 1
+   "loot": "Golan Gear Ltd",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/golangearltd.png",
+   "appearances": 13,
+   "last_seen_days": 39
   },
   {
    "mission": "Federal Emergency Bunker",
    "faction": "Outcasts",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
-   "loot": "Electrique",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/electrique.png",
-   "appearances": 21,
-   "last_seen_days": 16
+   "loot": "Legatus S.p.A.",
+   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/legatusspa.png",
+   "appearances": 19,
+   "last_seen_days": 40
   }
  ],
  "caches": [
@@ -56,17 +56,17 @@
    "type": "Prototype Gear Cache",
    "item": "Chest Pieces",
    "icon": "https://prototrack.gg/assets/division2/gear/chest.png",
-   "appearances": 36,
-   "last_seen_days": 9
+   "appearances": 37,
+   "last_seen_days": 1
   },
   {
    "type": "Prototype Weapon Cache",
    "item": "Pistols",
    "icon": "https://prototrack.gg/assets/division2/weapons/pistol.png",
-   "appearances": 27,
+   "appearances": 28,
    "last_seen_days": 1
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-17T21:38:33Z"
+ "updated": "2026-12-18T15:00:52Z"
 }
