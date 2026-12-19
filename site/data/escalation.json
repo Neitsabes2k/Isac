@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "week": [
   "2026-12-15",
   "2026-12-21"
@@ -9,64 +9,64 @@
    "mission": "Pathway Park",
    "faction": "Cleaners",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/cleaners.png",
-   "loot": "Habsburg Guard",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/habsburgguard.png",
-   "appearances": 17,
-   "last_seen_days": 22
+   "loot": "Future Initiative",
+   "lootIcon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   },
   {
    "mission": "Camp White Oak",
    "faction": "Black Tusk",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/blacktusks.png",
-   "loot": "Tipping Scales",
-   "lootIcon": "https://prototrack.gg/assets/division2/gearsets/tippingscales.png",
-   "appearances": 20,
-   "last_seen_days": 1
+   "loot": "Rifle",
+   "lootIcon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   },
   {
    "mission": "Grand Washington Hotel",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Richter & Kaiser GmbH",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/richterkaisergmbh.png",
-   "appearances": 10,
-   "last_seen_days": 63
+   "loot": "Legatus S.p.A.",
+   "lootIcon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   },
   {
    "mission": "Jefferson Trade Center",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Golan Gear Ltd",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/golangearltd.png",
-   "appearances": 13,
-   "last_seen_days": 39
+   "loot": "Breaking Point",
+   "lootIcon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   },
   {
    "mission": "Federal Emergency Bunker",
    "faction": "Outcasts",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
-   "loot": "Legatus S.p.A.",
-   "lootIcon": "https://prototrack.gg/assets/division2/brandsets/legatusspa.png",
-   "appearances": 19,
-   "last_seen_days": 40
+   "loot": "Assault Rifle",
+   "lootIcon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   }
  ],
  "caches": [
   {
    "type": "Prototype Gear Cache",
-   "item": "Chest Pieces",
-   "icon": "https://prototrack.gg/assets/division2/gear/chest.png",
-   "appearances": 37,
-   "last_seen_days": 1
+   "item": "Kneepads",
+   "icon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   },
   {
    "type": "Prototype Weapon Cache",
    "item": "Pistols",
    "icon": "https://prototrack.gg/assets/division2/weapons/pistol.png",
-   "appearances": 28,
+   "appearances": 29,
    "last_seen_days": 1
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-18T21:26:50Z"
+ "updated": "2026-12-19T14:11:20Z"
 }
