@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "week": [
   "2026-12-15",
   "2026-12-21"
@@ -9,7 +9,7 @@
    "mission": "Pathway Park",
    "faction": "Cleaners",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/cleaners.png",
-   "loot": "Concentrated Company",
+   "loot": "Aegis",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -18,7 +18,7 @@
    "mission": "Camp White Oak",
    "faction": "Black Tusk",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/blacktusks.png",
-   "loot": "Hunters Fury",
+   "loot": "Eclipse Protocol",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -27,7 +27,7 @@
    "mission": "Grand Washington Hotel",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Lengmo",
+   "loot": "Wyvern Wear",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -36,7 +36,7 @@
    "mission": "Jefferson Trade Center",
    "faction": "Hyenas",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/hyenas.png",
-   "loot": "Unit Alloys",
+   "loot": "Belstone Armory",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -45,7 +45,7 @@
    "mission": "Federal Emergency Bunker",
    "faction": "Outcasts",
    "factionIcon": "https://prototrack.gg/assets/division2/factions/outcasts.png",
-   "loot": "Kneepad",
+   "loot": "Measured Assembly",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -54,19 +54,19 @@
  "caches": [
   {
    "type": "Prototype Gear Cache",
-   "item": "Chest Pieces",
-   "icon": "https://prototrack.gg/assets/division2/gear/chest.png",
-   "appearances": 38,
-   "last_seen_days": 1
+   "item": "Masks",
+   "icon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   },
   {
    "type": "Prototype Weapon Cache",
-   "item": "Shotguns",
+   "item": "Assault Rifles",
    "icon": "",
    "appearances": 0,
    "last_seen_days": 0
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-20T20:56:17Z"
+ "updated": "2026-12-21T17:55:38Z"
 }
