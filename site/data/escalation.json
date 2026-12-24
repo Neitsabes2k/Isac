@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "week": [
   "2026-12-15",
   "2026-12-21"
@@ -9,7 +9,7 @@
    "mission": "Liberty Island",
    "faction": "",
    "factionIcon": "",
-   "loot": "Gear Mods",
+   "loot": "Rigger",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -18,7 +18,7 @@
    "mission": "Potomac Event Center",
    "faction": "",
    "factionIcon": "",
-   "loot": "Brazos de Arcabuz",
+   "loot": "Habsburg Guard",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -27,7 +27,7 @@
    "mission": "American History Museum",
    "faction": "",
    "factionIcon": "",
-   "loot": "Aegis",
+   "loot": "Sokolov Concern",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -36,7 +36,7 @@
    "mission": "Jefferson Plaza",
    "faction": "",
    "factionIcon": "",
-   "loot": "Unit Alloys",
+   "loot": "Gloves",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -45,7 +45,7 @@
    "mission": "Air & Space Museum",
    "faction": "",
    "factionIcon": "",
-   "loot": "Sokolov Concern",
+   "loot": "Aces & Eights",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -61,12 +61,12 @@
   },
   {
    "type": "Prototype Weapon Cache",
-   "item": "Rifles",
+   "item": "Shotguns",
    "icon": "",
    "appearances": 0,
    "last_seen_days": 0
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-23T22:26:17Z"
+ "updated": "2026-12-24T15:43:37Z"
 }
