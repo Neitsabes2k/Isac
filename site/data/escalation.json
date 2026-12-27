@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "week": [
   "2026-12-15",
   "2026-12-21"
@@ -9,7 +9,7 @@
    "mission": "Liberty Island",
    "faction": "",
    "factionIcon": "",
-   "loot": "Airaldi Holdings",
+   "loot": "Wyvern Wear",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -18,7 +18,7 @@
    "mission": "Potomac Event Center",
    "faction": "",
    "factionIcon": "",
-   "loot": "Badger Tuff",
+   "loot": "Pistol",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -27,7 +27,7 @@
    "mission": "American History Museum",
    "faction": "",
    "factionIcon": "",
-   "loot": "Richter & Kaiser GmbH",
+   "loot": "Breaking Point",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -36,7 +36,7 @@
    "mission": "Jefferson Plaza",
    "faction": "",
    "factionIcon": "",
-   "loot": "Gear Mods",
+   "loot": "Lengmo",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -45,7 +45,7 @@
    "mission": "Air & Space Museum",
    "faction": "",
    "factionIcon": "",
-   "loot": "Core Strength",
+   "loot": "Legatus S.p.A.",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -61,12 +61,12 @@
   },
   {
    "type": "Prototype Weapon Cache",
-   "item": "Rifles",
+   "item": "LMGs",
    "icon": "",
    "appearances": 0,
    "last_seen_days": 0
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-26T21:14:22Z"
+ "updated": "2026-12-27T15:21:40Z"
 }
