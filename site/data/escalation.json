@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "week": [
   "2026-12-15",
   "2026-12-21"
@@ -9,7 +9,7 @@
    "mission": "The Pentagon",
    "faction": "",
    "factionIcon": "",
-   "loot": "Mask",
+   "loot": "Douglas & Harding",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -18,7 +18,7 @@
    "mission": "DARPA Research Labs",
    "faction": "",
    "factionIcon": "",
-   "loot": "Ember Engine",
+   "loot": "Royal Works",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -27,7 +27,7 @@
    "mission": "District Union Arena",
    "faction": "",
    "factionIcon": "",
-   "loot": "Sokolov Concern",
+   "loot": "Hotshot",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -36,7 +36,7 @@
    "mission": "Roosevelt Island",
    "faction": "",
    "factionIcon": "",
-   "loot": "Gila Guard",
+   "loot": "Brazos de Arcabuz",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -45,7 +45,7 @@
    "mission": "Space Administration HQ",
    "faction": "",
    "factionIcon": "",
-   "loot": "Body Armor",
+   "loot": "Palisade Steelworks",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -54,19 +54,19 @@
  "caches": [
   {
    "type": "Prototype Gear Cache",
-   "item": "Holsters",
+   "item": "Masks",
    "icon": "",
    "appearances": 0,
    "last_seen_days": 0
   },
   {
    "type": "Prototype Weapon Cache",
-   "item": "Assault Rifles",
-   "icon": "",
-   "appearances": 0,
-   "last_seen_days": 0
+   "item": "Pistols",
+   "icon": "https://prototrack.gg/assets/division2/weapons/pistol.png",
+   "appearances": 29,
+   "last_seen_days": 1
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-29T22:57:26Z"
+ "updated": "2026-12-30T16:06:30Z"
 }
