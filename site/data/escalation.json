@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "week": [
   "2026-12-15",
   "2026-12-21"
@@ -9,7 +9,7 @@
    "mission": "The Pentagon",
    "faction": "",
    "factionIcon": "",
-   "loot": "Gila Guard",
+   "loot": "Hana-U Corporation",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -18,7 +18,7 @@
    "mission": "DARPA Research Labs",
    "faction": "",
    "factionIcon": "",
-   "loot": "Electrique",
+   "loot": "Brazos de Arcabuz",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -27,7 +27,7 @@
    "mission": "District Union Arena",
    "faction": "",
    "factionIcon": "",
-   "loot": "China Light Industries",
+   "loot": "Ongoing Directive",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -36,7 +36,7 @@
    "mission": "Roosevelt Island",
    "faction": "",
    "factionIcon": "",
-   "loot": "Marksman Rifle",
+   "loot": "Aces & Eights",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -45,7 +45,7 @@
    "mission": "Space Administration HQ",
    "faction": "",
    "factionIcon": "",
-   "loot": "Walker, Harris & Co",
+   "loot": "Gear Mods",
    "lootIcon": "",
    "appearances": 0,
    "last_seen_days": 0
@@ -54,19 +54,19 @@
  "caches": [
   {
    "type": "Prototype Gear Cache",
-   "item": "Masks",
-   "icon": "",
-   "appearances": 0,
-   "last_seen_days": 0
+   "item": "Chest Pieces",
+   "icon": "https://prototrack.gg/assets/division2/gear/chest.png",
+   "appearances": 38,
+   "last_seen_days": 1
   },
   {
    "type": "Prototype Weapon Cache",
-   "item": "Pistols",
-   "icon": "https://prototrack.gg/assets/division2/weapons/pistol.png",
-   "appearances": 29,
-   "last_seen_days": 1
+   "item": "Assault Rifles",
+   "icon": "",
+   "appearances": 0,
+   "last_seen_days": 0
   }
  ],
  "tracked_since": "2026-10-09",
- "updated": "2026-12-31T22:58:54Z"
+ "updated": "2027-01-01T16:42:24Z"
 }
